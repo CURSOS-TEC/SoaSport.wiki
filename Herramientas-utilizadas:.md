@@ -10,3 +10,6 @@ Se utiliza el siguiente enlace que describe las formas de hacer un Splash Screen
 # Login Fire Base:
 
 Enlace importante de youtube: [REF](https://www.youtube.com/watch?v=lPxE3D7Zf_s)
+
+# Enlace de la tipografía utilizada:
+[REF](https://www.dafont.com/es/houston.font)
