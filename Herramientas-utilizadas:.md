@@ -13,7 +13,8 @@ Enlace importante de youtube: [REF](https://www.youtube.com/watch?v=lPxE3D7Zf_s)
 
 # Login de Google:
 
-Guía oficial de [Firebase](https://firebase.google.com/docs/auth/android/google-signin?utm_source=studio)
+Guía oficial de [Firebase](https://firebase.google.com/docs/auth/android/google-signin?utm_source=studio).
+
 Se utiliza el siguiente tutorial: [Referencia](https://www.youtube.com/watch?v=SfV6sumayW0)
 # Enlace de la tipografía utilizada:
 
