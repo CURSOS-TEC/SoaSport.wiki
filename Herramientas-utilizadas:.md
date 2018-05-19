@@ -7,10 +7,12 @@ Create all the required sizes of Icons and Splashscreens for your app instantly 
 
 Se utiliza el siguiente enlace que describe las formas de hacer un Splash Screen: [Ref](https://android.jlelse.eu/the-complete-android-splash-screen-guide-c7db82bce565)
 
-# Login Fire Base:
+# Login Firebase:
 
 Enlace importante de youtube: [REF](https://www.youtube.com/watch?v=lPxE3D7Zf_s)
 
+# Login de Google:
+Se utiliza el siguiente tutorial: [Referencia](https://www.youtube.com/watch?v=SfV6sumayW0)
 # Enlace de la tipografía utilizada:
 
 Huston como fuente para el splash screen.
