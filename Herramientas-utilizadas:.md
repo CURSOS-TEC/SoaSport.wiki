@@ -29,3 +29,8 @@ Huston como fuente para el splash screen.
 [Facebook:](https://www.flaticon.com/free-icon/facebook-logo_59439#term=Facebook&page=1&position=6)
 
 [Basketball:](https://www.flaticon.com/free-icon/basketball_167739#term=Basketball&page=1&position=1)
+
+
+# Creación de Recycler view para mostrar card views dinámicos.
+
+[Referencia](https://www.simplifiedcoding.net/android-recyclerview-cardview-tutorial/)
