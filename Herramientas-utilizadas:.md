@@ -34,3 +34,6 @@ Huston como fuente para el splash screen.
 # Creación de Recycler view para mostrar card views dinámicos.
 
 [Referencia](https://www.simplifiedcoding.net/android-recyclerview-cardview-tutorial/)
+
+# Poner una imagen en un text view.
+[Link de Youtube](https://www.youtube.com/watch?v=sLEqq9rX-3k)
