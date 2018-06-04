@@ -30,6 +30,8 @@ Huston como fuente para el splash screen.
 
 [Basketball:](https://www.flaticon.com/free-icon/basketball_167739#term=Basketball&page=1&position=1)
 
+[Filtro:](https://www.flaticon.com/free-icon/funnel_929498#term=filter&page=1&position=8)
+
 
 # Creación de Recycler view para mostrar card views dinámicos.
 
@@ -37,3 +39,9 @@ Huston como fuente para el splash screen.
 
 # Poner una imagen en un text view.
 [Link de Youtube](https://www.youtube.com/watch?v=sLEqq9rX-3k)
+
+# Agregar card view style y action bar
+[Cardview](https://www.loopwiki.com/material-design/5-android-recyclerview-tutorial-layout-material-design-decoration-part-2/)
+[Action Bar](https://www.quora.com/How-do-I-add-an-icon-in-Android-Action-Bar)
+## Peso en los elementos del Linear Layout
+[Referencia](http://www.informit.com/articles/article.aspx?p=2007353&seqNum=2)
