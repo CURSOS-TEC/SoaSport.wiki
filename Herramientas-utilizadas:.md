@@ -43,5 +43,6 @@ Huston como fuente para el splash screen.
 # Agregar card view style y action bar
 [Cardview](https://www.loopwiki.com/material-design/5-android-recyclerview-tutorial-layout-material-design-decoration-part-2/)
 [Action Bar](https://www.youtube.com/watch?v=dpE8kzZznAU) y sus videos derivados.
+[Side Menu](https://www.youtube.com/watch?v=AS92bq3XxkA)
 ## Peso en los elementos del Linear Layout
 [Referencia](http://www.informit.com/articles/article.aspx?p=2007353&seqNum=2)
